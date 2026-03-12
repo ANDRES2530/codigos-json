@@ -1,0 +1,42 @@
+[
+    {
+        "producto": "Laptop",
+        "precio": 2500,
+        "cantidad": 3
+    },
+    {
+        "producto": "Teclado",
+        "precio": 45,
+        "cantidad": 4
+    },
+    {
+        "producto": "Tarjeta Gráfica",
+        "precio": 1200,
+        "cantidad": 2
+    },
+    {
+        "producto": "Impresora",
+        "precio": 600,
+        "cantidad": 3
+    },
+    {
+        "producto": "Cámara Web",
+        "precio": 90,
+        "cantidad": 4
+    },
+    {
+        "producto": "Micrófono",
+        "precio": 110,
+        "cantidad": 2
+    },
+    {
+        "producto": "Proyector",
+        "precio": 950,
+        "cantidad": 3
+    },
+    {
+        "producto": "Batería Externa",
+        "precio": 85,
+        "cantidad": 4
+    }
+]

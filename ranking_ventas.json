@@ -1,0 +1,10 @@
+[
+    {
+        "vendedor": "Ana",
+        "total_ventas": 9500
+    },
+    {
+        "vendedor": "Luis",
+        "total_ventas": 9000
+    }
+]

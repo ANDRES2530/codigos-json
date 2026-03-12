@@ -1,0 +1,22 @@
+[
+  {"producto": "Laptop", "precio": 2500, "cantidad": 3},
+  {"producto": "Mouse", "precio": 25, "cantidad": 10},
+  {"producto": "Teclado", "precio": 45, "cantidad": 4},
+  {"producto": "Monitor", "precio": 800, "cantidad": 6},
+  {"producto": "USB", "precio": 15, "cantidad": 20},
+  {"producto": "Disco Duro", "precio": 350, "cantidad": 5},
+  {"producto": "Memoria RAM", "precio": 150, "cantidad": 8},
+  {"producto": "Tarjeta Gráfica", "precio": 1200, "cantidad": 2},
+  {"producto": "Impresora", "precio": 600, "cantidad": 3},
+  {"producto": "Router", "precio": 120, "cantidad": 7},
+  {"producto": "Cámara Web", "precio": 90, "cantidad": 4},
+  {"producto": "Audífonos", "precio": 70, "cantidad": 9},
+  {"producto": "Micrófono", "precio": 110, "cantidad": 2},
+  {"producto": "Tablet", "precio": 900, "cantidad": 6},
+  {"producto": "Smartphone", "precio": 1800, "cantidad": 5},
+  {"producto": "Proyector", "precio": 950, "cantidad": 3},
+  {"producto": "Cargador", "precio": 40, "cantidad": 12},
+  {"producto": "Batería Externa", "precio": 85, "cantidad": 4},
+  {"producto": "Cable HDMI", "precio": 20, "cantidad": 15},
+  {"producto": "Adaptador USB", "precio": 18, "cantidad": 11}
+]
